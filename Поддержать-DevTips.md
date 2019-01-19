@@ -5,6 +5,6 @@
 
 #### Реквизиты для поддержки DevTips:
 
-PayPal: 
+PayPal: https://paypal.me/tihoho
 
-Yandex.Money: 
+Yandex.Money: https://money.yandex.ru/to/41001138447915
