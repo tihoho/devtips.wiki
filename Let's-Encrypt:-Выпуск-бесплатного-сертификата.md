@@ -17,6 +17,7 @@ DOMAIN=example.com
 ```bash
 cd ~
 git clone https://github.com/certbot/certbot
+cd certbot
 ```
 
 И собственно самое важное - запускаем генерацию сертификата для домена и всех его поддоменов:
